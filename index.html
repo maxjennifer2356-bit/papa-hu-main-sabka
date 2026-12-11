@@ -1,127 +1,44 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Redirecting...</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Max Jennifer</title>
 
-  <!-- =========================================================
-       UPDATE ONLY THIS LINK WHEN CLOUDFLARE TUNNEL RESTARTS hi
-       ========================================================= -->
-  <script>
-    const TARGET_URL = "https://aerobics-fidelity-dollhouse.ngrok-free.dev";
-  </script>
+<script>
+const TARGET_URL = "https://aerobics-fidelity-dollhouse.ngrok-free.dev";
+</script>
 
-  <!-- Fallback HTML Meta Redirect (0 seconds) -->
-  <meta http-equiv="refresh" content="0; url=https://aerobics-fidelity-dollhouse.ngrok-free.dev" />
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  font-family: Arial, sans-serif;
+}
 
-  <script>
-    // Immediate JS redirect (replaces history entry so Back button works cleanly)
-    window.location.replace(TARGET_URL);
-  </script>
-
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
-
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: radial-gradient(circle at top, #17265C 0%, #000000 75%);
-      color: #ffffff;
-      padding: 20px;
-    }
-
-    .card {
-      width: 100%;
-      max-width: 440px;
-      padding: 32px 28px;
-      border-radius: 18px;
-      background: rgba(23, 38, 92, 0.28);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(136, 227, 235, 0.25);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
-      text-align: center;
-    }
-
-    .spinner {
-      width: 42px;
-      height: 42px;
-      margin: 0 auto 20px;
-      border: 3px solid rgba(136, 227, 235, 0.2);
-      border-top-color: #7EFFA2;
-      border-radius: 50%;
-      animation: spin 0.8s linear infinite;
-    }
-
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
-
-    h1 {
-      font-size: 1.35rem;
-      font-weight: 600;
-      color: #88E3EB;
-      margin-bottom: 10px;
-    }
-
-    p {
-      font-size: 0.92rem;
-      color: #c8d6e5;
-      line-height: 1.5;
-      margin-bottom: 22px;
-    }
-
-    .url-box {
-      background: rgba(0, 0, 0, 0.55);
-      border: 1px solid rgba(123, 224, 254, 0.25);
-      border-radius: 10px;
-      padding: 10px 12px;
-      font-size: 0.8rem;
-      color: #7BE0FE;
-      word-break: break-all;
-      margin-bottom: 20px;
-    }
-
-    .btn {
-      display: inline-block;
-      width: 100%;
-      padding: 12px 18px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #7EFFA2, #88E3EB);
-      color: #000000;
-      font-weight: 700;
-      font-size: 0.95rem;
-      text-decoration: none;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
-    }
-  </style>
+a {
+  padding: 13px 40px;
+  border-radius: 8px;
+  background: #88E3EB;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+</style>
 </head>
-<body>
-  <div class="card">
-    <div class="spinner"></div>
-    <h1>Connecting to Server...</h1>
-    <p>Redirecting you automatically to the active tunnel. If nothing happens, tap the button below.</p>
-    <div class="url-box" id="display-url">Loading link...</div>
-    <a id="manual-link" class="btn" href="#">Open Website Now</a>
-  </div>
 
-  <script>
-    // Populate fallback UI with the active TARGET_URL
-    document.getElementById("display-url").textContent = TARGET_URL;
-    document.getElementById("manual-link").href = TARGET_URL;
-  </script>
+<body>
+
+<a id="openLink" href="#">OPEN WEBSITE</a>
+
+<script>
+document.getElementById("openLink").href = TARGET_URL;
+</script>
+
 </body>
 </html>
